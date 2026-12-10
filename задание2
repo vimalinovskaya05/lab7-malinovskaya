@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int p1, p2;
+    int sum1 = 0, sum2 = 0;
+
+    cout << "Очки первого игрока за 3 раунда:" << endl;
+    for (int i = 1; i <= 3; i++) {
+        cin >> p1;
+        sum1 += p1;
+    }
+
+    cout << "Очки второго игрока за 3 раунда:" << endl;
+    for (int i = 1; i <= 3; i++) {
+        cin >> p2;
+        sum2 += p2;
+    }
+
+    cout << "Сумма первого игрока: " << sum1 << endl;
+    cout << "Сумма второго игрока: " << sum2 << endl;
+    return 0;
+}
